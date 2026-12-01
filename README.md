@@ -1,6 +1,6 @@
 # Anyka-Micro `.github` repository
 
-This is the special `.github` repository for the [Anyka-Micro](https://github.com/Anyka-Micro) organization. It's for **maintainers**. Visitors see the organization page, which is built from `profile/README.md`.
+This is the special `.github` repository for the [AnykaMicro](https://github.com/Anyka-Micro) organization. It's for **maintainers**. Visitors see the organization page, which is built from `profile/README.md`.
 
 GitHub treats this repository specially. Some files here change what **every** repository in the organization shows, so treat edits with care.
 
